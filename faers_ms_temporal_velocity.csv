@@ -1,0 +1,78 @@
+drug_id,drug_name,fda_ms_approval,period_type,period_label,year,ms_all_reports,ms_serious_reports,ms_serious_pct,openfda_last_updated,max_receivedate
+ocrelizumab,Ocrelizumab,2017-03-28,annual_full,2018,2018,3931,2018,51.34,2026-10-28,2026-09-30
+ocrelizumab,Ocrelizumab,2017-03-28,annual_full,2019,2019,4911,3178,64.71,2026-10-28,2026-09-30
+ocrelizumab,Ocrelizumab,2017-03-28,annual_full,2020,2020,4647,3506,75.45,2026-10-28,2026-09-30
+ocrelizumab,Ocrelizumab,2017-03-28,annual_full,2021,2021,6001,3569,59.47,2026-10-28,2026-09-30
+ocrelizumab,Ocrelizumab,2017-03-28,annual_full,2022,2022,9943,4517,45.43,2026-10-28,2026-09-30
+ocrelizumab,Ocrelizumab,2017-03-28,annual_full,2023,2023,7141,3684,51.59,2026-10-28,2026-09-30
+ocrelizumab,Ocrelizumab,2017-03-28,annual_full,2024,2024,6349,2884,45.42,2026-10-28,2026-09-30
+ocrelizumab,Ocrelizumab,2017-03-28,annual_full,2025,2025,3141,1858,59.15,2026-10-28,2026-09-30
+ocrelizumab,Ocrelizumab,2017-03-28,annual_partial,2026 (Jan-Sep),2026,2269,1665,73.38,2026-10-28,2026-09-30
+ocrelizumab,Ocrelizumab,2017-03-28,matched_partial_year,2025 (Jan-Sep matched),2025,2386,1320,55.32,2026-10-28,2026-09-30
+ocrelizumab,Ocrelizumab,2017-03-28,matched_partial_year,2026 (Jan-Sep matched),2026,2269,1665,73.38,2026-10-28,2026-09-30
+ofatumumab,Ofatumumab,2020-08-20,annual_full,2018,2018,19,19,100.0,2026-10-28,2026-09-30
+ofatumumab,Ofatumumab,2020-08-20,annual_full,2019,2019,19,18,94.74,2026-10-28,2026-09-30
+ofatumumab,Ofatumumab,2020-08-20,annual_full,2020,2020,436,87,19.95,2026-10-28,2026-09-30
+ofatumumab,Ofatumumab,2020-08-20,annual_full,2021,2021,3395,788,23.21,2026-10-28,2026-09-30
+ofatumumab,Ofatumumab,2020-08-20,annual_full,2022,2022,4679,1313,28.06,2026-10-28,2026-09-30
+ofatumumab,Ofatumumab,2020-08-20,annual_full,2023,2023,5478,1977,36.09,2026-10-28,2026-09-30
+ofatumumab,Ofatumumab,2020-08-20,annual_full,2024,2024,2636,2141,81.22,2026-10-28,2026-09-30
+ofatumumab,Ofatumumab,2020-08-20,annual_full,2025,2025,2260,1907,84.38,2026-10-28,2026-09-30
+ofatumumab,Ofatumumab,2020-08-20,annual_partial,2026 (Jan-Sep),2026,1226,1038,84.67,2026-10-28,2026-09-30
+ofatumumab,Ofatumumab,2020-08-20,matched_partial_year,2025 (Jan-Sep matched),2025,1770,1502,84.86,2026-10-28,2026-09-30
+ofatumumab,Ofatumumab,2020-08-20,matched_partial_year,2026 (Jan-Sep matched),2026,1226,1038,84.67,2026-10-28,2026-09-30
+ublituximab,Ublituximab,2022-12-28,annual_full,2018,2018,0,0,,2026-10-28,2026-09-30
+ublituximab,Ublituximab,2022-12-28,annual_full,2019,2019,0,0,,2026-10-28,2026-09-30
+ublituximab,Ublituximab,2022-12-28,annual_full,2020,2020,0,0,,2026-10-28,2026-09-30
+ublituximab,Ublituximab,2022-12-28,annual_full,2021,2021,0,0,,2026-10-28,2026-09-30
+ublituximab,Ublituximab,2022-12-28,annual_full,2022,2022,1,1,100.0,2026-10-28,2026-09-30
+ublituximab,Ublituximab,2022-12-28,annual_full,2023,2023,176,26,14.77,2026-10-28,2026-09-30
+ublituximab,Ublituximab,2022-12-28,annual_full,2024,2024,919,120,13.06,2026-10-28,2026-09-30
+ublituximab,Ublituximab,2022-12-28,annual_full,2025,2025,1704,346,20.31,2026-10-28,2026-09-30
+ublituximab,Ublituximab,2022-12-28,annual_partial,2026 (Jan-Sep),2026,699,275,39.34,2026-10-28,2026-09-30
+ublituximab,Ublituximab,2022-12-28,matched_partial_year,2025 (Jan-Sep matched),2025,1160,240,20.69,2026-10-28,2026-09-30
+ublituximab,Ublituximab,2022-12-28,matched_partial_year,2026 (Jan-Sep matched),2026,699,275,39.34,2026-10-28,2026-09-30
+rituximab,Rituximab,1997-11-26,annual_full,2018,2018,393,208,52.93,2026-10-28,2026-09-30
+rituximab,Rituximab,1997-11-26,annual_full,2019,2019,326,217,66.56,2026-10-28,2026-09-30
+rituximab,Rituximab,1997-11-26,annual_full,2020,2020,490,374,76.33,2026-10-28,2026-09-30
+rituximab,Rituximab,1997-11-26,annual_full,2021,2021,588,440,74.83,2026-10-28,2026-09-30
+rituximab,Rituximab,1997-11-26,annual_full,2022,2022,619,545,88.05,2026-10-28,2026-09-30
+rituximab,Rituximab,1997-11-26,annual_full,2023,2023,624,471,75.48,2026-10-28,2026-09-30
+rituximab,Rituximab,1997-11-26,annual_full,2024,2024,1015,322,31.72,2026-10-28,2026-09-30
+rituximab,Rituximab,1997-11-26,annual_full,2025,2025,629,556,88.39,2026-10-28,2026-09-30
+rituximab,Rituximab,1997-11-26,annual_partial,2026 (Jan-Sep),2026,322,299,92.86,2026-10-28,2026-09-30
+rituximab,Rituximab,1997-11-26,matched_partial_year,2025 (Jan-Sep matched),2025,474,420,88.61,2026-10-28,2026-09-30
+rituximab,Rituximab,1997-11-26,matched_partial_year,2026 (Jan-Sep matched),2026,322,299,92.86,2026-10-28,2026-09-30
+cladribine,Cladribine,2019-03-29,annual_full,2018,2018,13,10,76.92,2026-10-28,2026-09-30
+cladribine,Cladribine,2019-03-29,annual_full,2019,2019,554,281,50.72,2026-10-28,2026-09-30
+cladribine,Cladribine,2019-03-29,annual_full,2020,2020,756,481,63.62,2026-10-28,2026-09-30
+cladribine,Cladribine,2019-03-29,annual_full,2021,2021,904,662,73.23,2026-10-28,2026-09-30
+cladribine,Cladribine,2019-03-29,annual_full,2022,2022,1004,791,78.78,2026-10-28,2026-09-30
+cladribine,Cladribine,2019-03-29,annual_full,2023,2023,1121,748,66.73,2026-10-28,2026-09-30
+cladribine,Cladribine,2019-03-29,annual_full,2024,2024,1086,737,67.86,2026-10-28,2026-09-30
+cladribine,Cladribine,2019-03-29,annual_full,2025,2025,1176,848,72.11,2026-10-28,2026-09-30
+cladribine,Cladribine,2019-03-29,annual_partial,2026 (Jan-Sep),2026,904,625,69.14,2026-10-28,2026-09-30
+cladribine,Cladribine,2019-03-29,matched_partial_year,2025 (Jan-Sep matched),2025,839,592,70.56,2026-10-28,2026-09-30
+cladribine,Cladribine,2019-03-29,matched_partial_year,2026 (Jan-Sep matched),2026,904,625,69.14,2026-10-28,2026-09-30
+natalizumab,Natalizumab,2004-11-23,annual_full,2018,2018,7773,3199,41.16,2026-10-28,2026-09-30
+natalizumab,Natalizumab,2004-11-23,annual_full,2019,2019,5868,2932,49.97,2026-10-28,2026-09-30
+natalizumab,Natalizumab,2004-11-23,annual_full,2020,2020,4813,2685,55.79,2026-10-28,2026-09-30
+natalizumab,Natalizumab,2004-11-23,annual_full,2021,2021,3706,2280,61.52,2026-10-28,2026-09-30
+natalizumab,Natalizumab,2004-11-23,annual_full,2022,2022,4047,2228,55.05,2026-10-28,2026-09-30
+natalizumab,Natalizumab,2004-11-23,annual_full,2023,2023,3730,1876,50.29,2026-10-28,2026-09-30
+natalizumab,Natalizumab,2004-11-23,annual_full,2024,2024,3043,1684,55.34,2026-10-28,2026-09-30
+natalizumab,Natalizumab,2004-11-23,annual_full,2025,2025,2611,1415,54.19,2026-10-28,2026-09-30
+natalizumab,Natalizumab,2004-11-23,annual_partial,2026 (Jan-Sep),2026,1578,711,45.06,2026-10-28,2026-09-30
+natalizumab,Natalizumab,2004-11-23,matched_partial_year,2025 (Jan-Sep matched),2025,2107,1178,55.91,2026-10-28,2026-09-30
+natalizumab,Natalizumab,2004-11-23,matched_partial_year,2026 (Jan-Sep matched),2026,1578,711,45.06,2026-10-28,2026-09-30
+fingolimod,Fingolimod,2010-09-21,annual_full,2018,2018,8114,3342,41.19,2026-10-28,2026-09-30
+fingolimod,Fingolimod,2010-09-21,annual_full,2019,2019,8934,4291,48.03,2026-10-28,2026-09-30
+fingolimod,Fingolimod,2010-09-21,annual_full,2020,2020,5706,2351,41.2,2026-10-28,2026-09-30
+fingolimod,Fingolimod,2010-09-21,annual_full,2021,2021,3285,2234,68.01,2026-10-28,2026-09-30
+fingolimod,Fingolimod,2010-09-21,annual_full,2022,2022,2914,1867,64.07,2026-10-28,2026-09-30
+fingolimod,Fingolimod,2010-09-21,annual_full,2023,2023,1762,1281,72.7,2026-10-28,2026-09-30
+fingolimod,Fingolimod,2010-09-21,annual_full,2024,2024,1034,881,85.2,2026-10-28,2026-09-30
+fingolimod,Fingolimod,2010-09-21,annual_full,2025,2025,826,695,84.14,2026-10-28,2026-09-30
+fingolimod,Fingolimod,2010-09-21,annual_partial,2026 (Jan-Sep),2026,577,515,89.25,2026-10-28,2026-09-30
+fingolimod,Fingolimod,2010-09-21,matched_partial_year,2025 (Jan-Sep matched),2025,639,517,80.91,2026-10-28,2026-09-30
+fingolimod,Fingolimod,2010-09-21,matched_partial_year,2026 (Jan-Sep matched),2026,577,515,89.25,2026-10-28,2026-09-30

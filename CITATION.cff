@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use these data, scripts, or findings, please cite this work as below."
+type: software
+title: "Comparative Infection, Hypogammaglobulinemia, Immune-Mediated Colitis, and Carry-Over PML Pharmacovigilance of Anti-CD20 Monoclonal Antibodies and Oral Cladribine in Multiple Sclerosis: Pivotal ClinicalTrials.gov Registry Synthesis, Indication-Stratified OpenFDA FAERS Surveillance, and 2026 FDA Label Audit"
+authors:
+  - family-names: Bailey
+    given-names: Jacob M.
+    orcid: "https://orcid.org/0009-0000-6433-5772"
+    email: jacob.michael.bailey@gmail.com
+date-released: "2026-12-07"
+license: MIT
+repository-code: "https://github.com/jmbailey-bio/MS-Anti-CD20-Cladribine-Pharmacovigilance"
+keywords:
+  - multiple sclerosis
+  - anti-CD20 monoclonal antibodies
+  - ocrelizumab
+  - ofatumumab
+  - ublituximab
+  - rituximab
+  - cladribine
+  - pharmacovigilance
+  - ClinicalTrials.gov
+  - OpenFDA FAERS
+  - hypogammaglobulinemia
+  - immune-mediated colitis
+  - progressive multifocal leukoencephalopathy
