@@ -8,6 +8,8 @@ authors:
     orcid: "https://orcid.org/0009-0000-6433-5772"
     email: jacob.michael.bailey@gmail.com
 date-released: "2026-12-07"
+version: "1.0.0"
+doi: "10.5281/zenodo.24923165"
 license: MIT
 repository-code: "https://github.com/jmbailey-bio/MS-Anti-CD20-Cladribine-Pharmacovigilance"
 keywords:

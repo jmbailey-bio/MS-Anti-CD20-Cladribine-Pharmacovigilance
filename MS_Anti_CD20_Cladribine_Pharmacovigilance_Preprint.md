@@ -6,6 +6,7 @@ ORCID: [0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772)
 Correspondence: `jacob.michael.bailey@gmail.com`
 
 **Date:** December 7, 2026  
+**DOI:** [10.5281/zenodo.24923165](https://doi.org/10.5281/zenodo.24923165)  
 **Repository:** [https://github.com/jmbailey-bio/MS-Anti-CD20-Cladribine-Pharmacovigilance](https://github.com/jmbailey-bio/MS-Anti-CD20-Cladribine-Pharmacovigilance)  
 **Study Scope:** Retrospective computational synthesis of public clinical trial registry data (ClinicalTrials.gov API v2), spontaneous post-marketing pharmacovigilance surveillance (OpenFDA FAERS), and structured regulatory prescribing information (OpenFDA USPI SPL). This work provides quantitative epidemiological and regulatory analysis for a scientific audience and does not constitute clinical care recommendations or prescribing guidance.
 
@@ -319,7 +320,7 @@ By synthesizing 7,286 analyzed participants across nine double-blind pivotal Pha
 
 ## 7. Data Availability and Reproducibility
 
-All analysis scripts, live-retrieved empirical tables, figure-generation pipelines, and manuscript typesetting code are prepared for public archival release at [https://github.com/jmbailey-bio/MS-Anti-CD20-Cladribine-Pharmacovigilance](https://github.com/jmbailey-bio/MS-Anti-CD20-Cladribine-Pharmacovigilance):
+All analysis scripts, live-retrieved empirical tables, figure-generation pipelines, and manuscript typesetting code are publicly archived at [https://github.com/jmbailey-bio/MS-Anti-CD20-Cladribine-Pharmacovigilance](https://github.com/jmbailey-bio/MS-Anti-CD20-Cladribine-Pharmacovigilance) and Zenodo ([10.5281/zenodo.24923165](https://doi.org/10.5281/zenodo.24923165)):
 
 - `ctgov_ms_dmt_safety_analysis.py` → `ctgov_ms_trial_metadata.csv`, `ctgov_ms_sae_events.csv`, `ctgov_ms_meta_summary.csv`
 - `faers_ms_dmt_analysis.py` → `faers_ms_cohort_counts.csv`, `faers_ms_disproportionality_results.csv`, `faers_ms_temporal_velocity.csv`
