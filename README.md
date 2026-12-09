@@ -1,5 +1,7 @@
 # Comparative Infection, Hypogammaglobulinemia, Immune-Mediated Colitis, and Carry-Over PML Pharmacovigilance of Anti-CD20 Monoclonal Antibodies and Oral Cladribine in Multiple Sclerosis
 
+Not yet passed internal AI review.
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24923165.svg)](https://doi.org/10.5281/zenodo.24923165)
 
 **Author:** Jacob M. Bailey (Independent Researcher, ORCID: [0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772))  
